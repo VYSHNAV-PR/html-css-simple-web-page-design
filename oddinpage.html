@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /*navbar*/
+        .topnav {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            /* background-color: aqua; */
+        }
+
+        .leftnav {
+            display: flex;
+            align-items: center;
+            padding-right: 160px;
+            /* background-color: brown; */
+            margin-right: 180px;
+
+
+        }
+
+        .leftnav img {
+            width: 50px;
+            height: 50px;
+            padding-right: 6px;
+            padding-top: 15px;
+            padding-bottom: 8px;
+        }
+
+        .leftnav .logotext {
+            width: 126px;
+            padding-right: 190px;
+            height: 39px;
+
+        }
+
+        /* .leftnav h3 {
+            padding-right: 180px;
+            font-family:  Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;;
+            font-weight: 100;
+
+        } */
+
+        .topnav a {
+            color: black;
+            text-align: center;
+            padding: 10px 15px;
+            text-decoration: none;
+            font-size: 16px;
+            font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+        }
+
+        .topnav a:hover {
+
+          box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+
+        }
+
+        .topnav button {
+            /* border-radius: 10px; */
+            background-color: oklch(51.1% 0.096 186.391);
+            border: none;
+            border-radius: 10%;
+            color: white;
+            padding: 12px;
+            padding-left: 14px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .topnav button:hover {
+            background-color: teal;
+            box-shadow: 1px 1px 4px grey;
+            ;
+        }
+
+        /*text div*/
+        .content {
+            justify-items: center;
+            /* background-color: aqua; */
+            padding-top: 140px;
+            padding-right: 16px;
+        }
+
+        .content button {
+            border: 1px solid black;
+            color: black;
+            background-color: whitesmoke;
+            margin-top: 30px;
+            text-decoration: none;
+            box-sizing: border-box;
+            border-radius: 3px;
+            padding: 10px 15px;
+            text-align: center;
+            display: flex;
+            font-size: 15px;
+
+
+        }
+
+
+        p {
+            font-size: 20px;
+            font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+            padding-top: 20px;
+            text-align: center;
+            opacity: 0.6;
+        }
+
+        .content h1 {
+            font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+            text-align: center;
+            font-size: 60px;
+            opacity: 0.8;
+        }
+
+        .content h2 {
+            font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+            text-align: center;
+            font-size: 60px;
+            opacity: 0.8;
+        }
+
+        /*image*/
+        .image {
+
+            justify-content: center;
+            /* background-color: blueviolet; */
+            padding-top: 15px;
+
+
+        }
+
+        .image img {
+            width: 100%;
+
+
+        }
+
+        /*next div*/
+        .content1 {
+            justify-items: center;
+            padding-top: 59px;
+
+
+        }
+
+        .content1 p {
+            font-size: 18px;
+            font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+            padding-top: 25px;
+            text-indent: 50px;
+            word-spacing: 5px;
+            text-align: center;
+            opacity: 0.6;
+
+        }
+
+        .content1 h1 {
+            font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+            text-align: center;
+            opacity: 0.7;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding-top: 49px;
+            gap: 20px;
+            column-gap: 100px;
+
+
+        }
+
+        .box {
+            text-align: center;
+            /* row-gap: 38px; */
+            width: 300px;
+            height: auto;
+
+
+        }
+
+        .box p {
+            font-size: 16px;
+            /* padding-top: 20px; */
+        }
+
+        .box h2 {
+            padding-top: 15px;
+        }
+
+        .box img {
+            width: 180px;
+            height: 180px;
+        }
+
+        .container1 {
+            /* display: flex;
+                justify-content: center; */
+            padding-top: 100px;
+            background-color: aliceblue;
+        }
+
+        .card {
+            padding-top: 90px;
+            display: grid;
+            flex-wrap: wrap;
+            grid-template-columns: auto auto auto;
+            row-gap: 45px;
+            column-gap: 40px;
+            justify-content: center;
+
+
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+
+
+        }
+
+        .card-content {
+            width: 220px;
+            height: auto;
+            text-align: center;
+            padding-top: 25px;
+        }
+
+        .card-content p {
+            padding-bottom: 25px;
+        }
+
+        .card-content:hover {
+            box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.1) 0px 3px 6px;
+        }
+
+        .card-btn {
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+
+        .card-btn button {
+            width: 180px;
+            background-color: whitesmoke;
+            border: 1px solid black;
+            border-radius: 1px;
+            color: rgb(11, 1, 1);
+            padding: 12px;
+            padding-left: 14px;
+            text-decoration: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+
+        .success-stories {
+
+            padding-top: 130px;
+
+
+        }
+
+        .container2 {
+
+            display: grid;
+            justify-content: center;
+            grid-template-columns: auto auto;
+            padding-top: 130px;
+            column-gap: 60px;
+            row-gap: 60px;
+            padding: 60px;
+
+
+
+        }
+
+        /* .profile{
+            background-color: #2ee424;
+           
+           
+        } */
+
+        .profile img {
+            vertical-align: middle;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            float: inline-start;
+            margin-top: 20px;
+            margin-left: 15px;
+        }
+
+        .profile h3 {
+            text-align: center;
+            width: 190px;
+            height: 3px;
+            font-size: 16px;
+            padding-left: 10px;
+
+
+        }
+
+        .profile p {
+            text-align: center;
+            font-size: 18px;
+            width: 476px;
+            height: auto;
+            text-align: start;
+            padding-left: 90px;
+            line-height: 1.5;
+
+        }
+
+
+
+        .link {
+            display: flex;
+            justify-content: center;
+            font-size: 19px;
+            padding-top: 20px;
+            padding-left: 35px;
+
+
+
+        }
+
+        .link a {
+            cursor: pointer;
+            color: oklch(35.177% 0.04173 190.727);
+            text-decoration: underline;
+
+        }
+
+        .link a:hover {
+            color: oklch(35.849% 0.04232 186.159);
+        }
+
+        .support {
+            padding-top: 150px;
+            padding-left: 50px;
+
+        }
+
+        .support h1 {
+            display: flex;
+            justify-content: center;
+            height: 30px;
+            font-size: 30px;
+        }
+
+        .learnmore {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            padding-top: 25px;
+            padding-left: 40px;
+        }
+
+        .learnmore .btn1 {
+            width: 125px;
+            background-color: whitesmoke;
+            border: 1px solid;
+            border-radius: 5px;
+            color: rgb(11, 1, 1);
+            padding: 12px;
+            padding-left: 14px;
+            text-decoration: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .learnmore .btn2 {
+            width: 140px;
+            background-color: oklch(51.1% 0.096 186.391);
+            border: none;
+            border-radius: 5%;
+            color: white;
+            padding: 12px;
+            padding-left: 14px;
+            text-decoration: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .learnmore .btn2:hover {
+            background-color: oklch(42.394% 0.06843 188);
+            box-shadow: 1px 1px 4px grey;
+        }
+
+
+
+        /*footer*/
+
+        .footer {
+
+            padding: 40px 80px;
+            
+
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border-bottom: 1px solid oklch(91.032% 0.00279 285.795);
+            padding-bottom: 50px;
+            padding-top: 90px;
+             padding-right: 50px;
+           
+        }
+
+        .footer-left {
+            flex: 1;
+            min-width: 250px;
+            padding-left: 60px;
+            position: static;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+
+        }
+
+        .logo-img {
+            width: 60px;
+            height: 60px;
+        }
+
+        .logo-text {
+            width: 140px;
+        }
+
+        .footer-left p {
+            text-align: left;
+            margin: 15px 1px;
+            width: 340px;
+            height: auto;
+            font-size: 14px;
+            padding: 10px;
+            line-height: 24px;
+
+        }
+
+        .social-icons img {
+            width: 20px;
+            margin-right: 18px;
+            padding-left: 10px;
+            opacity:0.8;
+            cursor: pointer;
+            padding-bottom: 15px;
+
+        }
+        .footer-right {
+            display: flex;
+            flex: 2;
+            justify-content:center;
+            flex-wrap: wrap;
+            padding-right: 30px;
+            gap: 15px;
+        }
+
+        .footer-right h4 {
+            margin-bottom: 10px;
+             font-size: 15px;
+             font-family: sans-serif;
+             padding-left: 10px;
+            line-height: 30px;
+        }
+
+        .footer-right ul {
+            list-style: none;
+            padding-right: 80px;
+          
+        }
+
+        .footer-right li {
+            margin:14px;
+            font-size: 14px;
+            font-family: sans-serif;
+            line-height: 23px;
+            
+        }
+
+        .footer-right a {
+            text-decoration: none;
+            color: #333;
+            /* transition: color 0.3s; */
+            cursor: pointer;
+            opacity: 0.9;
+        }
+
+        .footer-right a:hover {
+            color: #1c1c1d;
+        }
+
+        .footer-bottom {
+            color: black;
+            opacity: 0.6;
+            margin-top: 20px;
+            font-size: 12px;
+            padding-left: 75px;
+            float: inline-start;
+            padding-bottom: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topnav">
+        <div class="leftnav">
+            <img src="/images/odinpic.png" alt="logo">
+            <img src="/images/logotext.jpeg" alt="textimage" class="logotext">
+            <!-- <h3>THE ODIN PROJECT</h3> -->
+        </div>
+        <a class="active" href="">All Path</a>
+        <a href="">About</a>
+        <a href="">Community</a>
+        <a href="">Support Us</a>
+        <a href="">Sign In</a>
+        <button>Get started</button>
+    </div>
+
+    <div class="content">
+        <h1>Your <span style="color: #A9792B;">Career in Web
+                Development</span></h1>
+        <h2>Starts Here</h2>
+        <p>Our full stack curriculum is free and supported by a <br>
+            passionate open source community.</p><br>
+        <button>View Full Curriculam</button>
+    </div>
+    <div class="image">
+        <img src="/images/home.svg" alt="image">
+    </div>
+    <div class="content1">
+        <h1 style="font-size: 30px;">How it Works </h1>
+        <p>This is the website we wish we had when we were learning on our own. We scour the<br> internet looking for
+            only the best resources to supplement your learning and present them <br> in a logical order.</p>
+    </div>
+
+    <div class="container">
+        <div class="box">
+            <img src="/images/learn.svg" alt="learn">
+            <p style="font-size: 25px;">Learn</p>
+            <p>Learn from a curriculum with the best <br>curated online tutorials, blogs, and courses.</p>
+        </div>
+        <div class="box">
+            <img src="/images/build.svg" alt="build">
+            <p style="font-size: 25px;">Build</p>
+            <p>Build dozens of portfolio-worthy <br>projects along the way, from simple <br>scripts to full programs and
+                deployed <br> websites.</p>
+        </div>
+        <div class="box">
+            <img src="/images/connect.svg" alt="connect">
+            <p style="font-size: 25px;">Connect</p>
+            <p>You're not alone. Learn and get help <br> from our friendly community of <br> beginner and experienced
+                developers.</p>
+        </div>
+
+    </div>
+
+    <div class="container1">
+        <p style="font-size: 30px;"><b>Learn everything you need to know</b></p>
+        <div class="card">
+            <div class="card-content">
+                <img src="images/badge.svg" alt="badge1">
+                <p style="font-size: 20px;text-align: center;"><b>Intermediate <br> HTML and <br> CSS</b></p>
+
+            </div>
+            <div class="card-content">
+                <img src="images/badge2.svg" alt="badge2">
+                <p style="font-size: 20px;text-align: center;"><b>Advanced <br> HTML and <br> CSS</b></p>
+
+            </div>
+            <div class="card-content">
+                <img src="images/badge3.svg" alt="badge3">
+                <p style="font-size: 20px;text-align: center;"><b>Databases</b></p>
+            </div>
+            <div class="card-content">
+                <img src="images/badge4.svg" alt="badge4">
+                <p style="font-size: 20px;text-align: center;"><b>Javascript</b></p>
+
+            </div>
+            <div class="card-content">
+                <img src="images/badge5.svg" alt="badge5">
+                <p style="font-size: 20px;text-align: center;"><b>React</b></p>
+
+            </div>
+            <div class="card-content">
+                <img src="images/badge6.svg" alt="badge6">
+                <p style="font-size: 20px;text-align: center;"><b>NodeJS</b></p>
+
+            </div>
+            <div class="card-content">
+                <img src="images/badge7.svg" alt="badge7">
+                <p style="font-size: 20px;text-align: center;"><b>Ruby on Rails</b></p>
+
+            </div>
+            <div class="card-content">
+                <img src="images/badge8.svg" alt="badge8">
+                <p style="font-size: 20px;text-align: center;"><b>Ruby</b></p>
+
+            </div>
+            <div class="card-content">
+                <img src="images/badge9.svg" alt="badge9">
+                <p style="font-size: 20px;text-align: center;"><b>Getting Hired</b></p>
+
+            </div>
+        </div>
+        <div class="card-btn">
+            <button>Explore curriculum</button>
+        </div>
+
+
+    </div>
+    <div class="success-stories">
+        <p style="font-size: 30px;"><b>Success Stories</b></p>
+    </div>
+    <div class="container2">
+        <div class="profile">
+            <img src="images/profilepic.jpg" alt="profile1">
+            <h3><u>Rob Pando</u></h3>
+            <p>TOP was a perfect match for my learning style. Not walking me through an entire project but actually
+                forcing me to figure it out on my own, by pointing me...</p>
+        </div>
+        <div class="profile">
+            <img src="images/profilepic2.jpg" alt="profile2">
+            <h3><u>Cody Loyd</u></h3>
+            <p>Before I started the Odin Project I had literally ZERO programming experience. After almost exactly a
+                year of working through the program, I was offered a job as a front...</p>
+        </div>
+        <div class="profile">
+            <img src="images/profilepic3.jpg" alt="profile3">
+            <h3 style="width: 190px;padding-left: 60px;"><u>Andrej Dragojević</u></h3>
+            <p>An incredible self-paced curriculum that consists of the best resources for learning programming on the
+                web! It was an invaluable resource on my path to a becoming a software developer. <br>...</p>
+        </div>
+        <div class="profile">
+            <img src="images/profilepic4.jpg" alt="profile4">
+            <h3><u>Skip Gibson</u></h3>
+            <p>Before I found The Odin Project I had very little direction with my learning, jumping from topic to topic
+                then trying to piece things together as I went. <br>Having this...</p>
+
+        </div>
+    </div>
+
+    <div class="link">
+        <a href="">Read more success stories</a>
+    </div>
+    <div class="support">
+        <h1>Support us!</h1>
+        <p style="font-size: 14px;">The Odin Project is funded by the community. Join us in empowering <br> learners
+            around the globe by supporting
+            The Odin Project!</p>
+    </div>
+    <div class="learnmore">
+        <button class="btn1">Learn more</button>
+        <button class="btn2">Donate now &#8594;</button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="logo">
+                    <img src="images/odinpic.png" alt="Odin Logo" class="logo-img">
+                    <img src="images/logotext.jpeg" alt="odin text" class="logo-text">
+                </div>
+                <p>High quality coding education maintained by an open source community.</p>
+                <div class="social-icons">
+                    <img src="images/github.svg" alt="GitHub">
+                    <a href="#"><img src="images/discord.svg" alt="Discord" ></a>
+                    <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="images/twitter-x.svg" alt="X"></a>
+                </div>
+            </div>
+
+            <div class="footer-right">
+                <div>
+                    <h4>About us</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contribute</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Guides</h4>
+                    <ul>
+                        <li><a href="#">Community guides</a></li>
+                        <li><a href="#">Installation guides</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer-bottom">© 2025 The Odin Project. All rights reserved.</p>
+    </footer>
+
+
+</body>
+
+</html>
